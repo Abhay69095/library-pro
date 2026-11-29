@@ -1,0 +1,6 @@
+{
+  "name": "BiblioTech Library Management System",
+  "description": "Full-stack MERN Library Management System with real-time inventory, student records, book issue and return workflows, automated fine calculation, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
